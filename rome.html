@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <title>AeroShqip – Romë</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f8;
+      color: #222;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0b5ed7, #0dcaf0);
+      color: white;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 26px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      opacity: 0.85;
+    }
+
+    .city-hero {
+      height: 70vh;
+      background: linear-gradient(
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.55)
+      ),
+      url('https://i0.wp.com/www.touristitaly.com/wp-content/uploads/2023/03/Trevi-Fountain-rome-2-scaled.jpg?fit=4272%2C2848&ssl=1')
+      center/cover no-repeat;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .city-hero h2 {
+      font-size: 48px;
+    }
+
+    .city-content {
+      max-width: 1000px;
+      margin: 60px auto;
+      background-color: white;
+      padding: 60px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .city-content h3 {
+      font-size: 32px;
+      color: #0b5ed7;
+      margin-bottom: 20px;
+    }
+
+    .city-content p {
+      font-size: 18px;
+      line-height: 1.7;
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .fact-box {
+      background-color: #eef2f6;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    footer {
+      background-color: #0b5ed7;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .city-content {
+        padding: 35px 25px;
+        margin: 30px 15px;
+      }
+
+      .city-hero h2 {
+        font-size: 34px;
+      }
+    }
+    .reserve-btn {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 15px 35px;
+      background-color: #0dcaf0;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      text-decoration: none;
+    }
+
+    .reserve-btn:hover {
+      background-color: #0b5ed7;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AeroShqip ✈️</h1>
+  <nav>
+    <a href="kryefaqja.html">Kryefaqja</a>
+    <a href="destinacionet.html">Destinacionet</a>
+    <a href="sherbimet.html" class="nav">Shërbimet</a>
+    <a href="destinacionet.html" class="nav">Destinacionet</a>
+  </nav>
+</header>
+
+<section class="city-hero">
+  <h2>Romë</h2>
+</section>
+
+<section class="city-content">
+  <h3>Rreth Romës</h3>
+
+  <p>
+    Roma është kryeqyteti i Italisë dhe një nga qytetet më të vjetra në botë,
+    e njohur për historinë e saj mbi 2,000-vjeçare.
+  </p>
+
+  <p>
+    Qyteti është i famshëm për Koloseun, Vatikanin, arkitekturën klasike,
+    artin, kulturën dhe kuzhinën italiane.
+  </p>
+
+  <div class="facts">
+    <div class="fact-box">Popullsia: ~2.8 milionë</div>
+    <div class="fact-box">Monedha: Euro (€)</div>
+    <div class="fact-box">Aeroporti: FCO</div>
+    <div class="fact-box">Zona Kohore: CET</div>
+  </div>
+  <a href="RezervoRo.html" class="reserve-btn">Rezervo tani</a>
+</section>
+
+<footer>
+  <p>© 2026 AeroShqip Airlines – Kompani Ajrore Fiktive</p>
+</footer>
+
+</body>
+</html>

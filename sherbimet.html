@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <title>AeroShqip – Shërbimet</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f8;
+      color: #222;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0b5ed7, #0dcaf0);
+      color: white;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 26px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .services {
+      padding: 70px 60px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .services h3 {
+      text-align: center;
+      font-size: 36px;
+      color: #0b5ed7;
+      margin-bottom: 50px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .service-box {
+      background-color: white;
+      padding: 35px 25px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .service-box:hover {
+      transform: translateY(-8px);
+    }
+
+    .service-box h4 {
+      color: #0dcaf0;
+      margin-bottom: 15px;
+      font-size: 22px;
+    }
+
+    .service-box p {
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    footer {
+      background-color: #0b5ed7;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .services {
+        padding: 40px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AeroShqip ✈️</h1>
+  <nav>
+    <a href="kryefaqja.html">Kryefaqja</a>
+    <a href="rreth-nesh.html">Rreth Nesh</a>
+    <a href="sherbimet.html">Shërbimet</a>
+    <a href="destinacionet.html">Destinacionet</a>
+  </nav>
+</header>
+
+<section class="services">
+  <h3>Shërbimet Tona</h3>
+
+  <div class="service-grid">
+    <div class="service-box">
+      <h4>Komoditet në Bord</h4>
+      <p>
+        Sedilje moderne, hapësirë e mjaftueshme për këmbë dhe ambient i
+        qetë për një udhëtim sa më të rehatshëm.
+      </p>
+    </div>
+
+    <div class="service-box">
+      <h4>Siguri Maksimale</h4>
+      <p>
+        Fluturime sipas standardeve ndërkombëtare të sigurisë dhe
+        mirëmbajtje e vazhdueshme e avionëve.
+      </p>
+    </div>
+
+    <div class="service-box">
+      <h4>Staf Profesional</h4>
+      <p>
+        Ekuipazh i trajnuar dhe mikpritës që kujdeset për çdo pasagjer
+        gjatë gjithë udhëtimit.
+      </p>
+    </div>
+
+    <div class="service-box">
+      <h4>Çmime të Përballueshme</h4>
+      <p>
+        Oferta fleksibile dhe çmime konkurruese për udhëtime të shpeshta
+        dhe të planifikuara.
+      </p>
+    </div>
+  </div>
+  
+</section>
+
+<footer>
+  <p>© 2026 AeroShqip Airlines – Kompani Ajrore Fiktive</p>
+</footer>
+
+</body>
+</html>

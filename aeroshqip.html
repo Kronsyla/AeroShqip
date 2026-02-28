@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <title>AeroShqip | Airlines</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f8;
+      color: #222;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0b5ed7, #0dcaf0);
+      color: white;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: opacity 0.3s;
+    }
+
+    nav a:hover {
+      opacity: 0.8;
+    }
+
+    .hero {
+  background: url('https://images.unsplash.com/photo-1529070538774-1843cb3265df') center/cover no-repeat;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+    }
+
+    .hero h2 {
+      font-size: 46px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .hero button {
+      padding: 14px 30px;
+      border: none;
+      background-color: #0dcaf0;
+      color: #000;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .hero button:hover {
+      background-color: #0bbcd6;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 70px 80px;
+    }
+
+    .about {
+      background-color: white;
+    }
+
+    .about h3 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #0b5ed7;
+    }
+
+    .about p {
+      font-size: 17px;
+      line-height: 1.7;
+      max-width: 900px;
+    }
+
+    .services {
+      background-color: #eef2f6;
+    }
+
+    .services h3 {
+      font-size: 32px;
+      margin-bottom: 40px;
+      text-align: center;
+      color: #0b5ed7;
+    }
+
+    .service-boxes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .box {
+      background-color: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .box:hover {
+      transform: translateY(-8px);
+    }
+
+    .box h4 {
+      margin-bottom: 12px;
+      color: #0dcaf0;
+    }
+
+    .destinations {
+      background-color: white;
+      text-decoration: none;
+      color: #0b5ed7;
+    }
+
+    .destinations h3 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: #0b5ed7;
+      text-decoration: none;
+    }
+
+    .destination-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      text-decoration: none;
+    }
+
+    .destination {
+      background-color: #eef2f6;
+      padding: 20px 30px;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+      
+    }
+    .destination
+    footer {
+      background-color: #0b5ed7;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    footer p {
+      opacity: 0.9;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      section {
+        padding: 50px 30px;
+      }
+
+      .hero h2 {
+        font-size: 34px;
+      }
+    }
+    nav:hover{
+      color: #000 ;
+    }
+
+   
+    .rezervo a {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: white;
+    text-align: center;  
+  width: 200px;
+display: block;
+,margin: 0;  }
+
+    .rezervo {
+      display: flex;
+      flex-wrap: wrap;
+      gap:10x;
+      justify-content: center;
+      text-align: center;
+      width: 200px;
+      text-align: center;
+    display: block;
+    margin: 0;
+
+    }
+
+  
+    a:hover{
+      color: white
+    }
+    .button-wrapper{
+  display: flex;
+  justify-content: center; 
+  align-items: center;    
+}
+
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+
+
+.rezervo {
+    background-color: #0bbcd6;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 24px; 
+    text-decoration: none;
+    display: inline-block; 
+    text-align: center;
+    transition: all 0.3s ease; 
+}
+
+.rezervo:hover {
+    background-color: #09a8c0; 
+    transform: scale(0.95); 
+    cursor: pointer;
+}
+
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AeroShqip ✈️</h1>
+  <nav>
+    <a href="kryefaqja.html" class="nav">Kryefaqja</a>
+    <a href="rreth-nesh.html" class="nav">Rreth Nesh</a>
+    <a href="sherbimet.html" class="nav">Shërbimet</a>
+    <a href="destinacionet.html" class="nav">Destinacionet</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-content">
+    <div class="button-wrapper"></div>
+    <h2>Fluturo me Besim</h2>
+    <p>AeroShqip është linja ajrore fiktive shqiptare që kombinon sigurinë, komoditetin dhe çmimet e përballueshme.</p>
+    <a href="destinacionet.html" class="rezervo">Rezervo Tani</a>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <h3>Rreth AeroShqip</h3>
+  <p>
+    AeroShqip Airlines është një kompani ajrore fiktive e themeluar për të lidhur Shqipërinë me botën. Ne ofrojmë fluturime moderne, staf profesional dhe një eksperiencë udhëtimi të nivelit të lartë për çdo pasagjer.
+  </p>
+</section>
+
+<section class="services" id="services">
+  <h3>Shërbimet Tona</h3>
+  <div class="service-boxes">
+    <div class="box">
+      <h4>Komoditet Maksimal</h4>
+      <p>Sedilje të rehatshme dhe hapësirë e mjaftueshme për një udhëtim të qetë.</p>
+    </div>
+    <div class="box">
+      <h4>Siguri e Lartë</h4>
+      <p>Standardet më të larta të sigurisë ajrore dhe mirëmbajtje e vazhdueshme.</p>
+    </div>
+    <div class="box">
+      <h4>Staf Profesional</h4>
+      <p>Ekuipazh i trajnuar për t’ju shërbyer me përkushtim.</p>
+    </div>
+  </div>
+</section>
+
+  
+ 
+  
+</section>
+
+<footer>
+  <p>© 2026 AeroShqip Airlines – Kompani Ajrore Fiktive</p>
+</footer>
+
+</body>
+</html>

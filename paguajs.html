@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<title>Rezervo Fluturim – Stamboll</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+body{
+  background:#f4f6f8;
+}
+header{
+  background:#0b5ed7;
+  color:white;
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:25px;
+  font-weight:bold;
+}
+nav a:hover{
+  opacity:0.85;
+}
+.city-hero{
+  height:45vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://www.civitatis.com/blog/wp-content/uploads/2024/03/shutterstock_291252509-scaled.jpg') center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  text-align:center;
+}
+.city-hero h2{
+  font-size:42px;
+}
+.content{
+  max-width:650px;
+  margin:30px auto;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+h3{
+  color:#0b5ed7;
+  margin-bottom:15px;
+}
+label{
+  display:block;
+  margin:15px 0 5px;
+  font-weight:bold;
+}
+input, select{
+  width:100%;
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  font-size:16px;
+}
+.price-display{
+  margin:20px 0;
+  font-size:20px;
+  font-weight:bold;
+  color:#0b5ed7;
+}
+.btn{
+  width:100%;
+  padding:15px;
+  background:#0dcaf0;
+  color:white;
+  font-size:18px;
+  font-weight:bold;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+}
+.btn:hover{
+  background:#0b5ed7;
+  transform:scale(1.05);
+}
+footer{
+  margin-top:50px;
+  background:#0b5ed7;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>AeroShqip ✈️</h1>
+  <nav>
+    <a href="kryefaqja.html">Kryefaqja</a>
+    <a href="destinacionet.html">Destinacionet</a>
+    <a href="sherbimet.html" class="nav">Shërbimet</a>
+    <a href="destinacionet.html" class="nav">Destinacionet</a>
+  </nav>
+</header>
+
+<section class="city-hero">
+  <h2>Rezervo Fluturimin – Stamboll</h2>
+</section>
+
+<div class="content">
+  <h3>Detajet e Fluturimit</h3>
+
+  <label>Data e Nisjes:</label>
+  <input type="date">
+
+  <label>Data e Kthimit (opsionale):</label>
+  <input type="date">
+
+  <label>Emri i Plotë:</label>
+  <input type="text" placeholder="Shkruaj emrin tënd">
+
+  <label>Email:</label>
+  <input type="email" placeholder="shembull@mail.com">
+
+  <label>Klasa e Biletës:</label>
+  <select id="flight-class">
+    <option data-price="110">Economy (~€110)</option>
+    <option data-price="380">Business (~€380)</option>
+    <option data-price="750">First Class (~€750)</option>
+  </select>
+
+  <div class="price-display">Çmimi: €110</div>
+
+  <h3>Pagesa</h3>
+
+  <label>Numri i Kartës:</label>
+  <input type="text" placeholder="1234 5678 9012 3456">
+
+  <label>Data e Skadencës:</label>
+  <input type="month">
+
+  <label>CVV:</label>
+  <input type="text" placeholder="123">
+
+  <button class="btn" onclick="alert('✅ Rezervimi për Stamboll u krye me sukses!')">
+    Paguaj & Rezervo
+  </button>
+</div>
+
+<footer>
+  © 2026 AeroShqip – Kompani Ajrore Fiktive
+</footer>
+
+<script>
+const select = document.getElementById('flight-class');
+const priceDisplay = document.querySelector('.price-display');
+
+select.addEventListener('change', () => {
+  const price = select.selectedOptions[0].dataset.price;
+  priceDisplay.textContent = 'Çmimi: €' + price;
+});
+</script>
+
+</body>
+</html>

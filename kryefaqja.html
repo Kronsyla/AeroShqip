@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <title>AeroShqip – Kryefaqja</title>
+    <style>
+        * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #222;
+}
+
+/* HEADER + NAV */
+header {
+  background: linear-gradient(135deg, #0b5ed7, #0dcaf0);
+  color: white;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 26px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 80vh;
+  background: linear-gradient(
+    rgba(0,0,0,0.55),
+    rgba(0,0,0,0.55)
+  ),
+  url("https://images.unsplash.com/photo-1529070538774-1843cb3265df")
+  center/cover no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 600px;
+  margin-bottom: 25px;
+}
+
+.hero button {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 30px;
+  background-color: #0dcaf0;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background-color: #0bbcd6;
+}
+
+/* FOOTER */
+footer {
+  background-color: #0b5ed7;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+    </style>
+
+</head>
+<body>
+
+<header>
+  <h1>AeroShqip ✈️</h1>
+  <nav>
+    <a href="kryefaqja.html">Kryefaqja</a>
+    <a href="rreth-nesh.html">Rreth Nesh</a>
+    <a href="sherbimet.html">Shërbimet</a>
+    <a href="destinacionet.html">Destinacionet</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Fluturo me Besim</h2>
+  <p>Linja ajrore fiktive shqiptare që lidh Shqipërinë me botën.</p>
+  <button>Rezervo Tani</button>
+</section>
+
+<footer>
+  <p>© 2026 AeroShqip Airlines</p>
+</footer>
+
+</body>
+</html>
